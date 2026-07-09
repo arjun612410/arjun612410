@@ -32,7 +32,7 @@
 
 ## 📊 GitHub Stats:
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=arjun612410&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arjun612410&layout=compact&theme=tokyonight&hide_border=true)
+![Your GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=arjun612410&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=arjun612410&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Streak Stats](https://streak-stats.demolab.com/?user=arjun612410&theme=tokyonight&hide_border=true)
