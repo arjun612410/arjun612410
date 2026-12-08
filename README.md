@@ -19,7 +19,7 @@
 > Building intelligent systems by combining Machine Learning, NLP, and scalable backend engineering.
 
 - 🎓 B.Tech CSE (AIML) student at Guru Teg Bahadur 4th Centenary Engineering College.
-- 💼 Former Data Science & ML Intern at **Zaalima Development**.
+- 💼 Data Science & ML Intern at **Zaalima Development**.
 - 🧠 Experienced in building end-to-end ML pipelines, model training, evaluation, and deployment.
 - 🚀 Working with **FastAPI, Docker, MLflow, AWS, and Apache Airflow** to turn ML models into production-style applications.
 - 🌐 Exploring **LLMs, Prompt Engineering, RAG, and AI Agents**.
@@ -32,7 +32,7 @@
 
 ### Data Science & ML Intern | Zaalima Development
 
-**Project: Context-Aware Fashion Recommendation Engine**
+**Context-Aware Fashion Recommendation Engine**
 
 - Built the retrieval layer of a two-tower recommendation system by exporting 64-dimensional embeddings and indexing **105,542 articles** in FAISS.
 - Implemented exact Top-K similarity search with optional Redis caching.
@@ -56,6 +56,8 @@
 
 **Tech Stack:** Python, MongoDB, Scikit-learn, MLflow, FastAPI, Streamlit, Docker, AWS.
 
+
+
 ### 2. Intelligent Resume Screener
 
 - Developed an end-to-end ML pipeline combining NLP-based skill extraction, Sentence-BERT semantic embeddings, and XGBoost classification.
@@ -66,6 +68,8 @@
 - Deployed an interactive Streamlit application with PDF upload and skill-gap analysis.
 
 **Tech Stack:** Python, NLP, Sentence-BERT, Hugging Face Transformers, XGBoost, Streamlit.
+
+
 
 \<br/>
 
@@ -94,8 +98,10 @@
 \</details>
 
 \<details open>
-\<summary>\<b>Backend & APIs\</b>\</summary>
+\<summary>\<b>Data Science & MLOps\</b>\</summary>
 \<br/>
+
+
 
 
 \
@@ -104,10 +110,8 @@
 \</details>
 
 \<details open>
-\<summary>\<b>Data Science & MLOps\</b>\</summary>
+\<summary>\<b>Backend & APIs\</b>\</summary>
 \<br/>
-
-
 
 
 \
@@ -144,6 +148,7 @@
 ## 🎓 Education
 
 **Guru Teg Bahadur 4th Centenary Engineering College**
+
 New Delhi, India | 2024 – 2028
 
 - Bachelor of Technology – Computer Science & Engineering (AIML)
@@ -166,13 +171,11 @@ New Delhi, India | 2024 – 2028
 
 \<br/>
 
-\<div align="center">
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=arjun612410&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=arjun612410\&theme=react-dark\&hide_border=true)" width="100%"/>
-\</div>
+\<div align="center"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=arjun612410&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=arjun612410\&theme=react-dark\&hide_border=true)" width="100%"/> \</div>
 
 \<br/>
 
-## 🏆 GitHub Trophies
+## 🏆 Trophies
 
 \<div align="center"> \<img src="[https://github-profile-trophy.vercel.app/?username=arjun612410&theme=algolia&no-frame=true&row=1&column=7](https://github-profile-trophy.vercel.app/?username=arjun612410\&theme=algolia\&no-frame=true\&row=1\&column=7)" /> \</div>
 
